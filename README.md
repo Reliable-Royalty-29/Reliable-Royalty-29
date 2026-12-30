@@ -1,65 +1,69 @@
-<!-- Profile visuals are maintained in assets/ and rendered as SVG images by GitHub. -->
-<p align="center">
-  <img src="./assets/profile-hero.svg" alt="Dheeman Das — DevOps Engineer II at SEI, 7× cloud certified. Kubernetes, Infrastructure as Code, cloud engineering and SRE." width="100%">
-</p>
+<picture>
+  <source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/Reliable-Royalty-29/Reliable-Royalty-29/main/assets/dd/cover-mobile.jpg">
+  <img src="./assets/dd/cover.jpg" width="100%" alt="Dheeman Das · DevOps Engineer II at SEI · DevOps and site reliability · Azure, Kubernetes and Terraform">
+</picture>
 
 <p align="center">
-  <a href="https://linkedin.com/in/dheeman-das"><img src="https://img.shields.io/badge/LinkedIn-Connect-12344A?style=for-the-badge&logo=linkedin&logoColor=8DE4EF" alt="Connect on LinkedIn"></a>
-  <a href="https://reliable-royalty-29.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-252A49?style=for-the-badge&logo=githubpages&logoColor=C4C0FF" alt="Explore portfolio"></a>
-  <a href="./Dheeman_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-1B3834?style=for-the-badge&logo=readthedocs&logoColor=8CF4C4" alt="View resume"></a>
-  <a href="https://medium.com/@dheemandas1997"><img src="https://img.shields.io/badge/Medium-Read-29243D?style=for-the-badge&logo=medium&logoColor=DEC8FF" alt="Read articles"></a>
+  <a href="https://github.com/Reliable-Royalty-29/Reliable-Royalty-29/blob/main/Dheeman%20Das%20-%20DevOps_Resume.pdf"><img src="./assets/dd/resume.svg" width="132" height="40" alt="View résumé"></a>
+  <a href="https://www.linkedin.com/in/dheeman-das/"><img src="./assets/dd/linkedin.svg" width="132" height="40" alt="Connect on LinkedIn"></a>
+  <a href="https://reliable-royalty-29.github.io/portfolio/"><img src="./assets/dd/portfolio.svg" width="132" height="40" alt="Explore my portfolio"></a>
+  <a href="mailto:dheemandass2912@gmail.com"><img src="./assets/dd/email.svg" width="132" height="40" alt="Email Dheeman"></a>
 </p>
 
-## About me
+I’m **Dheeman**, a DevOps engineer in **Kolkata, India** with **5+ years** building and operating Azure infrastructure. At SEI, I cut Azure DevOps pipeline runtime from **90 minutes to 10** and built a dashboard to spot recurring failures.
 
-I'm **Dheeman Das**, a DevOps Engineer II at SEI with seven cloud certifications. My focus is cloud infrastructure, CI/CD automation, container orchestration and infrastructure as code, with a growing emphasis on site reliability and DevSecOps.
+<picture>
+  <source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/Reliable-Royalty-29/Reliable-Royalty-29/main/assets/dd/impact-mobile.svg">
+  <img src="./assets/dd/impact.svg" width="100%" alt="89% shorter pipeline runs, from 90 minutes to 10. A DORA dashboard for 300+ pipelines. 80+ microservices on Azure Kubernetes Service. 10% lower cloud infrastructure costs.">
+</picture>
 
-I'm passionate about making deployments repeatable, infrastructure maintainable and systems easier to operate. I'm exploring **DevOps and Site Reliability Engineering opportunities**.
+## Kubernetes in production
 
-- **Currently building:** a multi-node Kubernetes lab for deployment, troubleshooting, observability and recovery practice.
-- **Engineering interests:** AKS, EKS, Terraform, automation, reliability, and secure delivery.
-- **Writing:** [Technical articles on Medium](https://medium.com/@dheemandas1997).
+- **Traffic migration.** I led the move from NGINX Ingress to Kubernetes Gateway API. I configured HTTP routes and TLS, then staged cutovers across development, QA, UAT and production.
+- **Service reliability.** I manage Helm releases for 80+ microservices on Azure Kubernetes Service (AKS) and investigate production incidents.
+- **Delivery metrics.** My dashboard runs on AKS and tracks DORA metrics and failure trends across 300+ Azure DevOps pipelines.
 
-## Engineering toolkit
+## Open source
 
-<p align="center">
-  <img src="./assets/engineering-toolkit.svg" alt="Cloud: Azure, AWS, AKS, EKS. Infrastructure as Code: Terraform, Git, Linux, Python. Delivery: Azure DevOps, Jenkins, Docker, Kubernetes. Reliability: Grafana, monitoring, DevSecOps and troubleshooting." width="100%">
-</p>
+<a href="https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/pull/311">
+  <picture>
+    <source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/Reliable-Royalty-29/Reliable-Royalty-29/main/assets/dd/azure-pr-mobile.svg">
+    <img src="./assets/dd/azure-pr.svg" width="100%" alt="View Azure Verified Modules pull request #311 for AKS upgrade scheduling">
+  </picture>
+</a>
 
-## Open-source contributions
+The AKS Terraform module [fixed the upgrade channel at `patch`](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/issues/192) and gave teams no way to schedule maintenance. [My proposed change](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/pull/311) lets teams choose a channel and schedule Kubernetes and node OS updates separately. Existing configurations keep their defaults.
 
-**[Azure Verified Modules · AKS production pattern — PR #311](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/pull/311)**
+## Lab notes
 
-Submitted a feature that exposes configurable Kubernetes upgrade channels and planned maintenance windows in the AKS Terraform module, preserving existing defaults and improving flexibility for upgrade planning. Addresses [Azure issue #192](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/issues/192).
+- **[Why won’t this pod start?](https://github.com/Reliable-Royalty-29/kubernetes-troubleshooting)** Reproduce an [image pull failure](https://github.com/Reliable-Royalty-29/kubernetes-troubleshooting/tree/main/ImagePullBackOff), a [crash loop](https://github.com/Reliable-Royalty-29/kubernetes-troubleshooting/tree/main/CrashLoopBackOff) or a [scheduling issue](https://github.com/Reliable-Royalty-29/kubernetes-troubleshooting/tree/main/pods-not-schedulable) in Kubernetes.
+- **[What changes after a build?](https://github.com/Reliable-Royalty-29/Multi-Microservice-Deployment-on-AKS)** Follow a Docker image from Azure Pipelines to Azure Container Registry and see how the pipeline updates the Kubernetes manifest.
+- **[When is a host under pressure?](https://github.com/Reliable-Royalty-29/cloud-native-monitoring-app)** A small Flask app reads CPU and memory usage with Python’s `psutil` and flags readings above 80%.
+- **[How do I provision Azure from a pipeline?](https://github.com/Reliable-Royalty-29/Terraform-Project)** Walk through Terraform remote state and the build and release stages in Azure DevOps.
 
-[![Pull request status](https://img.shields.io/github/pulls/detail/state/Azure/terraform-azurerm-avm-ptn-aks-production/311?style=flat-square&label=PR%20311&color=60A5FA)](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/pull/311)
+<details>
+<summary><strong>Career, tools and credentials</strong></summary>
 
-## Featured projects
+### Experience
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [**AKS multi-microservice deployment**](https://github.com/Reliable-Royalty-29/Multi-Microservice-Deployment-on-AKS) | Containerized microservices, Azure Pipelines, Azure Container Registry and AKS |
-| [**Terraform infrastructure automation**](https://github.com/Reliable-Royalty-29/Terraform-Project) | Terraform workflows, Azure remote state and Azure DevOps CI/CD |
-| [**Cloud-native monitoring app**](https://github.com/Reliable-Royalty-29/cloud-native-monitoring-app) | Python/Flask resource monitoring, Docker, AWS ECR and EKS deployment |
-| [**Kubernetes troubleshooting**](https://github.com/Reliable-Royalty-29/kubernetes-troubleshooting) | Common Kubernetes operational errors and troubleshooting practice |
+- **SEI · DevOps Engineer II** — March 2025 to present. I built Azure DevOps agents on AKS, earning SEI’s Pat on the Back award.
+- **PwC · Associate DevOps Engineer** — September 2024 to March 2025. I cut Docker build times by 25% with multi-stage builds.
+- **Ingram Micro · Cloud Solution Engineer** — July 2021 to September 2024. I built reusable Terraform modules with AzureRM and AzAPI and automated deployments in Azure DevOps.
 
-## GitHub activity
+### Tools I use
 
-<p align="center">
-  <a href="https://github.com/Reliable-Royalty-29">
-    <img src="https://github-readme-stats.vercel.app/api?username=Reliable-Royalty-29&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0C1424&amp;title_color=8DE4EF&amp;text_color=DDE9F5&amp;icon_color=ACB1FF&amp;rank_icon=github" alt="Dheeman's GitHub activity" width="49%">
-  </a>
-  <a href="https://github.com/Reliable-Royalty-29?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reliable-Royalty-29&amp;layout=compact&amp;hide_border=true&amp;bg_color=0C1424&amp;title_color=8DE4EF&amp;text_color=DDE9F5" alt="Most-used languages in public repositories" width="49%">
-  </a>
-</p>
+- **Infrastructure** · Azure, Terraform, Kubernetes, Helm, Docker
+- **Delivery and automation** · Azure DevOps, GitHub Actions, PowerShell, Bash
+- **Security** · Wiz, Trivy, SonarQube
 
-[View my GitHub activity and repositories](https://github.com/Reliable-Royalty-29?tab=repositories)
+### Microsoft credentials
 
-## Connect
+- AZ-900 · Azure Fundamentals
+- AZ-104 · Azure Administrator Associate
+- AZ-400 · Designing and Implementing Microsoft DevOps Solutions
 
-I'm happy to discuss cloud engineering, Kubernetes, infrastructure automation and DevOps/SRE opportunities.
+</details>
 
-**[LinkedIn](https://linkedin.com/in/dheeman-das) · [Portfolio](https://reliable-royalty-29.github.io/portfolio/) · [Medium](https://medium.com/@dheemandas1997) · [Email](mailto:dheeman2912@gmail.com)**
+---
 
-<p align="center"><sub>Automate thoughtfully. Build for reliability. Keep learning.</sub></p>
+I’m open to **DevOps and SRE roles**. [Connect on LinkedIn](https://www.linkedin.com/in/dheeman-das/) or [email me](mailto:dheemandass2912@gmail.com). [Read my articles on Medium](https://medium.com/@dheemandas1997).

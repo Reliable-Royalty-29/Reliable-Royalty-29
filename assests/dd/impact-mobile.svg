@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="416" viewBox="0 0 656 416" role="img" aria-label="89% shorter pipeline runs, 300+ pipelines monitored, 80+ microservices on AKS and 10% lower cloud costs." font-family="Arial, Helvetica, sans-serif">
+<title>89% shorter pipeline runs, 300+ pipelines monitored, 80+ microservices on AKS and 10% lower cloud costs.</title><defs>
+ <linearGradient id="surface" x1="0" x2=".72" y1="0" y2="1"><stop stop-color="#1b2633"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#506072"/><stop offset="1" stop-color="#2b3441"/></linearGradient>
+ <radialGradient id="ember"><stop stop-color="#ff8532" stop-opacity=".17"/><stop offset="1" stop-color="#ff8532" stop-opacity="0"/></radialGradient>
+ <linearGradient id="heat"><stop stop-color="#ff6a14"/><stop offset="1" stop-color="#ffb764"/></linearGradient>
+</defs>
+ <style>
+  .signal{stroke-dasharray:40 1200; animation:trace 9s linear infinite}
+  @keyframes trace{ from{stroke-dashoffset:45}to{stroke-dashoffset:-1199} }
+  @media (prefers-reduced-motion:reduce) { .signal {animation:none;stroke:transparent} }
+ </style>
+ <rect x="1" y="1" width="654" height="414" rx="18" fill="#0a1018" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M25 1H631" stroke="#fb8a39" opacity=".92" stroke-width="2" class="signal"/>
+<g transform="translate(0 0)">
+  <rect x="9" y="9" width="310" height="190" rx="12" fill="url(#surface)" opacity=".72"/>
+  <g transform="translate(35 0)">
+    <text x="-2" y="82" font-weight="bold" font-size="68" letter-spacing="-3" fill="#f4f9ff">89<tspan font-size="47" fill="#ff944a" letter-spacing="0" dx="2">%</tspan></text>
+    <g transform="translate(217 40) scale(1.38)" fill="none" stroke="#97acc3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M4 4v16h16M8 7l5 5 3-3 6 6m-6 0h6V9"/></g>
+    <text x="0" y="123" font-size="24" font-weight="bold" fill="#e5ecf6">shorter pipeline runs</text>
+    <text x="0" y="158" font-size="22" fill="#a4b8cf">90 min → 10 min</text>
+  </g>
+</g>
+<g transform="translate(328 0)">
+  <rect x="9" y="9" width="310" height="190" rx="12" fill="url(#surface)" opacity=".72"/>
+  <g transform="translate(35 0)">
+    <text x="-2" y="82" font-weight="bold" font-size="68" letter-spacing="-3" fill="#f4f9ff">300<tspan font-size="47" fill="#ff944a" letter-spacing="0" dx="2">+</tspan></text>
+    <g transform="translate(217 40) scale(1.38)" fill="none" stroke="#97acc3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M9 21h6M12 18v3M5 12h3l2-5 3 8 2-5h4"/></g>
+    <text x="0" y="123" font-size="24" font-weight="bold" fill="#e5ecf6">pipelines monitored</text>
+    <text x="0" y="158" font-size="22" fill="#a4b8cf">DORA dashboard</text>
+  </g>
+</g>
+<g transform="translate(0 208)">
+  <rect x="9" y="9" width="310" height="190" rx="12" fill="url(#surface)" opacity=".72"/>
+  <g transform="translate(35 0)">
+    <text x="-2" y="82" font-weight="bold" font-size="68" letter-spacing="-3" fill="#f4f9ff">80<tspan font-size="47" fill="#ff944a" letter-spacing="0" dx="2">+</tspan></text>
+    <g transform="translate(217 40) scale(1.38)" fill="none" stroke="#97acc3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="m12 2 5 3v5l-5 3-5-3V5Zm-5 9-5 3v5l5 3 5-3v-6m5-2 5 3v5l-5 3-5-3"/></g>
+    <text x="0" y="123" font-size="24" font-weight="bold" fill="#e5ecf6">microservices</text>
+    <text x="0" y="158" font-size="22" fill="#a4b8cf">on Azure Kubernetes</text>
+  </g>
+</g>
+<g transform="translate(328 208)">
+  <rect x="9" y="9" width="310" height="190" rx="12" fill="url(#surface)" opacity=".72"/>
+  <g transform="translate(35 0)">
+    <text x="-2" y="82" font-weight="bold" font-size="68" letter-spacing="-3" fill="#f4f9ff">10<tspan font-size="47" fill="#ff944a" letter-spacing="0" dx="2">%</tspan></text>
+    <g transform="translate(217 40) scale(1.38)" fill="none" stroke="#97acc3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="m3 7 6 6 4-4 8 8m-7 0h7v-7"/><path d="M3 20H21"/></g>
+    <text x="0" y="123" font-size="24" font-weight="bold" fill="#e5ecf6">lower cloud costs</text>
+    <text x="0" y="158" font-size="22" fill="#a4b8cf">Resource optimization</text>
+  </g>
+</g>
+</svg>

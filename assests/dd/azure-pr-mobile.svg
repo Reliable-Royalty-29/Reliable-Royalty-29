@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="184" viewBox="0 0 656 184" role="img" aria-label="Azure Verified Modules · Scheduling AKS upgrades with Terraform · View pull request 311" font-family="Arial, Helvetica, sans-serif">
+<title>Azure Verified Modules · Scheduling AKS upgrades with Terraform · View pull request 311</title><defs>
+ <linearGradient id="surface" x1="0" x2=".72" y1="0" y2="1"><stop stop-color="#1b2633"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#506072"/><stop offset="1" stop-color="#2b3441"/></linearGradient>
+ <radialGradient id="ember"><stop stop-color="#ff8532" stop-opacity=".17"/><stop offset="1" stop-color="#ff8532" stop-opacity="0"/></radialGradient>
+ <linearGradient id="heat"><stop stop-color="#ff6a14"/><stop offset="1" stop-color="#ffb764"/></linearGradient>
+</defs>
+ <defs>
+   <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.15" fill="#95bbe2" opacity=".18"/></pattern>
+   <linearGradient id="signal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffbd81"/><stop offset="1" stop-color="#ff6e16"/></linearGradient>
+   <linearGradient id="panel"><stop stop-color="#101925"/><stop offset="1" stop-color="#070c12"/></linearGradient>
+ </defs>
+ <rect x="1" y="1" width="654" height="182" rx="18" fill="url(#panel)" stroke="url(#edge)" stroke-width="2"/>
+ <rect x="256" y="2" width="398" height="180" rx="16" fill="url(#grid)"/>
+ <ellipse cx="526" cy="92" rx="220" ry="92" fill="url(#ember)"/>
+ 
+ <g transform="translate(26 22) scale(0.67)">
+   <rect x=".75" y=".75" width="84" height="84" rx="22" fill="#ff973b" fill-opacity=".08" stroke="#ff913b" stroke-opacity=".5" stroke-width="1.5"/>
+   <g fill="none" stroke="url(#signal)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="28" cy="26" r="6"/><path d="M28 32V54"/><circle cx="28" cy="60" r="6"/><path d="M58 54V37q0-11-11-11h-6m7-7-7 7 7 7"/><circle cx="58" cy="60" r="6"/>
+   </g>
+ </g>
+ <text x="98" y="59" font-size="20" fill="#ff9e55" letter-spacing="2.5" font-weight="bold">AZURE VERIFIED MODULES</text>
+ <text x="29" y="141" font-size="43" fill="#f1f6ff" font-weight="bold" letter-spacing="-1">AKS upgrade scheduling</text>
+ <g transform="translate(461 21)">
+  <rect x="0" y="0" width="170" height="58" rx="15" fill="#ff9a47"/>
+  <text x="19" y="38" font-size="25" fill="#211405" font-weight="bold">PR #311</text>
+  <path d="M132 36l15-15m-14 0h14v14" fill="none" stroke="#211405" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 324" width="1120" height="324" role="img" aria-labelledby="title desc">
+<title id="title">Engineering toolkit</title><desc id="desc">Four glass panels showing cloud platforms, infrastructure as code, delivery and orchestration, and reliability and security.</desc>
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17293b"/><stop offset=".65" stop-color="#121d30"/><stop offset="1" stop-color="#1d2640"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#517f96"/><stop offset=".5" stop-color="#36445e"/><stop offset="1" stop-color="#545576"/></linearGradient>
+ <pattern id="dots" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="2" cy="2" r="1" fill="#9bb3d0" opacity=".12"/></pattern>
+</defs>
+<g transform="translate(1 1)">
+ <rect width="550" height="158" rx="16" fill="#0a1321"/>
+ <rect x="1" y="1" width="548" height="152" rx="16" fill="url(#panel)" stroke="url(#rim)" stroke-width="1.4"/>
+ <rect x="419" y="5" width="125" height="144" rx="10" fill="url(#dots)"/>
+ <path d="M18 0H115" stroke="#75e4ef" stroke-width="2.2" opacity=".8" stroke-linecap="round"/>
+ <rect x="25" y="28" width="66" height="66" rx="14" fill="#75e4ef" fill-opacity=".08" stroke="#75e4ef" stroke-opacity=".34"/>
+ <g transform="translate(37 39)" color="#75e4ef"><path d="M8 29h23a8 8 0 0 0 1-16 12 12 0 0 0-23-1A9 9 0 0 0 8 29Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M17 21l5-5 5 5M22 16v11" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+ <g font-family="Arial,Helvetica,sans-serif">
+ <text x="113" y="48" font-size="25" font-weight="bold" fill="#e7f1ff">Cloud platforms</text>
+ <text x="113" y="81" font-size="20" fill="#75e4ef">Azure · AWS</text>
+ <text x="113" y="108" font-size="19" fill="#abc1d5">AKS · EKS</text>
+ </g>
+ <path d="M24 134H526" stroke="#75e4ef" opacity=".12"/>
+ <path d="M24 134H80" stroke="#75e4ef" stroke-width="2" opacity=".8"/>
+ </g>
+<g transform="translate(569 1)">
+ <rect width="550" height="158" rx="16" fill="#0a1321"/>
+ <rect x="1" y="1" width="548" height="152" rx="16" fill="url(#panel)" stroke="url(#rim)" stroke-width="1.4"/>
+ <rect x="419" y="5" width="125" height="144" rx="10" fill="url(#dots)"/>
+ <path d="M18 0H115" stroke="#acb1ff" stroke-width="2.2" opacity=".8" stroke-linecap="round"/>
+ <rect x="25" y="28" width="66" height="66" rx="14" fill="#acb1ff" fill-opacity=".08" stroke="#acb1ff" stroke-opacity=".34"/>
+ <g transform="translate(37 39)" color="#acb1ff"><path d="m7 8 11 6v13L7 21Zm16 1 11 6v13l-11-6ZM23 28l11 6-11 6-11-6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" transform="translate(0 -4)"/></g>
+ <g font-family="Arial,Helvetica,sans-serif">
+ <text x="113" y="48" font-size="25" font-weight="bold" fill="#e7f1ff">Infrastructure as Code</text>
+ <text x="113" y="81" font-size="20" fill="#acb1ff">Terraform · Git</text>
+ <text x="113" y="108" font-size="19" fill="#abc1d5">Linux · Python</text>
+ </g>
+ <path d="M24 134H526" stroke="#acb1ff" opacity=".12"/>
+ <path d="M24 134H80" stroke="#acb1ff" stroke-width="2" opacity=".8"/>
+ </g>
+<g transform="translate(1 165)">
+ <rect width="550" height="158" rx="16" fill="#0a1321"/>
+ <rect x="1" y="1" width="548" height="152" rx="16" fill="url(#panel)" stroke="url(#rim)" stroke-width="1.4"/>
+ <rect x="419" y="5" width="125" height="144" rx="10" fill="url(#dots)"/>
+ <path d="M18 0H115" stroke="#8cf4c4" stroke-width="2.2" opacity=".8" stroke-linecap="round"/>
+ <rect x="25" y="28" width="66" height="66" rx="14" fill="#8cf4c4" fill-opacity=".08" stroke="#8cf4c4" stroke-opacity=".34"/>
+ <g transform="translate(37 39)" color="#8cf4c4"><path d="M5 8h12v12H5zm22 18h12v12H27zM24 8h12v12H24zM17 14h7M30 20v6M11 20v12h16" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -2)"/></g>
+ <g font-family="Arial,Helvetica,sans-serif">
+ <text x="113" y="48" font-size="25" font-weight="bold" fill="#e7f1ff">Delivery &amp; orchestration</text>
+ <text x="113" y="81" font-size="20" fill="#8cf4c4">Azure DevOps · Jenkins</text>
+ <text x="113" y="108" font-size="19" fill="#abc1d5">Docker · Kubernetes</text>
+ </g>
+ <path d="M24 134H526" stroke="#8cf4c4" opacity=".12"/>
+ <path d="M24 134H80" stroke="#8cf4c4" stroke-width="2" opacity=".8"/>
+ </g>
+<g transform="translate(569 165)">
+ <rect width="550" height="158" rx="16" fill="#0a1321"/>
+ <rect x="1" y="1" width="548" height="152" rx="16" fill="url(#panel)" stroke="url(#rim)" stroke-width="1.4"/>
+ <rect x="419" y="5" width="125" height="144" rx="10" fill="url(#dots)"/>
+ <path d="M18 0H115" stroke="#e2b3fb" stroke-width="2.2" opacity=".8" stroke-linecap="round"/>
+ <rect x="25" y="28" width="66" height="66" rx="14" fill="#e2b3fb" fill-opacity=".08" stroke="#e2b3fb" stroke-opacity=".34"/>
+ <g transform="translate(37 39)" color="#e2b3fb"><path d="M4 28h9l4-12 6 19 5-11h10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="2" y="5" width="38" height="34" rx="5" stroke="currentColor" stroke-width="1.7" fill="none"/></g>
+ <g font-family="Arial,Helvetica,sans-serif">
+ <text x="113" y="48" font-size="25" font-weight="bold" fill="#e7f1ff">Reliability &amp; security</text>
+ <text x="113" y="81" font-size="20" fill="#e2b3fb">Grafana · Monitoring</text>
+ <text x="113" y="108" font-size="19" fill="#abc1d5">DevSecOps · Troubleshooting</text>
+ </g>
+ <path d="M24 134H526" stroke="#e2b3fb" opacity=".12"/>
+ <path d="M24 134H80" stroke="#e2b3fb" stroke-width="2" opacity=".8"/>
+ </g>
+</svg>

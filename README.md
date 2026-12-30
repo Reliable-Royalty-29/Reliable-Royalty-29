@@ -1,41 +1,65 @@
-<h1 align="center">Hi , I'm Dheeman Das <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<!-- Profile visuals are maintained in assets/ and rendered as SVG images by GitHub. -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=DevOps+Engineer+II@SEI;Computer+Science+Student;Azure+DevOps+Expert;DevSecOps+and+Cloud+DevOps+enthusiastic;7X+Cloud+Certified;IAC+Expert;Always+learning+new+things;Keep+hustling+:)"></a>
+  <img src="./assets/profile-hero.svg" alt="Dheeman Das — DevOps Engineer II at SEI, 7× cloud certified. Kubernetes, Infrastructure as Code, cloud engineering and SRE." width="100%">
 </p>
 
-<br>
-
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
-
-<br><br>
-- 🌱 I’m currently learning **DevSecOps and Cloud DevOps**
-
-- 📝 I regularly write articles on [https://medium.com/@dheemandas2912](https://medium.com/@dheemandas1997)
-
-- 💬 Ask me about **DevOps Tools**
-
-- 📫 How to reach me **dheeman2912@gmail.com**
-
-- 📄 Know about my experiences [My_Portfolio](https://reliable-royalty-29.github.io/portfolio/)
-
-- ⚡ Fun fact **I thing I am funny :)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dheeman-das" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dheeman-das" height="30" width="40" /></a>
-<a href="https://medium.com/@dheemandas1997" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@dheemandas1997" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/dheeman-das"><img src="https://img.shields.io/badge/LinkedIn-Connect-12344A?style=for-the-badge&logo=linkedin&logoColor=8DE4EF" alt="Connect on LinkedIn"></a>
+  <a href="https://reliable-royalty-29.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-252A49?style=for-the-badge&logo=githubpages&logoColor=C4C0FF" alt="Explore portfolio"></a>
+  <a href="./Dheeman_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-1B3834?style=for-the-badge&logo=readthedocs&logoColor=8CF4C4" alt="View resume"></a>
+  <a href="https://medium.com/@dheemandas1997"><img src="https://img.shields.io/badge/Medium-Read-29243D?style=for-the-badge&logo=medium&logoColor=DEC8FF" alt="Read articles"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## About me
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=reliable-royalty-29&show_icons=true&locale=en&layout=compact" alt="reliable-royalty-29" /></p>
+I'm **Dheeman Das**, a DevOps Engineer II at SEI with seven cloud certifications. My focus is cloud infrastructure, CI/CD automation, container orchestration and infrastructure as code, with a growing emphasis on site reliability and DevSecOps.
 
-<br><be>
+I'm passionate about making deployments repeatable, infrastructure maintainable and systems easier to operate. I'm exploring **DevOps and Site Reliability Engineering opportunities**.
 
-## 🐍 A Snake Eating my Contributions Graph
-	
-<p align = "center">
-	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
+- **Currently building:** a multi-node Kubernetes lab for deployment, troubleshooting, observability and recovery practice.
+- **Engineering interests:** AKS, EKS, Terraform, automation, reliability, and secure delivery.
+- **Writing:** [Technical articles on Medium](https://medium.com/@dheemandas1997).
+
+## Engineering toolkit
+
+<p align="center">
+  <img src="./assets/engineering-toolkit.svg" alt="Cloud: Azure, AWS, AKS, EKS. Infrastructure as Code: Terraform, Git, Linux, Python. Delivery: Azure DevOps, Jenkins, Docker, Kubernetes. Reliability: Grafana, monitoring, DevSecOps and troubleshooting." width="100%">
 </p>
+
+## Open-source contributions
+
+**[Azure Verified Modules · AKS production pattern — PR #311](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/pull/311)**
+
+Submitted a feature that exposes configurable Kubernetes upgrade channels and planned maintenance windows in the AKS Terraform module, preserving existing defaults and improving flexibility for upgrade planning. Addresses [Azure issue #192](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/issues/192).
+
+[![Pull request status](https://img.shields.io/github/pulls/detail/state/Azure/terraform-azurerm-avm-ptn-aks-production/311?style=flat-square&label=PR%20311&color=60A5FA)](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-production/pull/311)
+
+## Featured projects
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [**AKS multi-microservice deployment**](https://github.com/Reliable-Royalty-29/Multi-Microservice-Deployment-on-AKS) | Containerized microservices, Azure Pipelines, Azure Container Registry and AKS |
+| [**Terraform infrastructure automation**](https://github.com/Reliable-Royalty-29/Terraform-Project) | Terraform workflows, Azure remote state and Azure DevOps CI/CD |
+| [**Cloud-native monitoring app**](https://github.com/Reliable-Royalty-29/cloud-native-monitoring-app) | Python/Flask resource monitoring, Docker, AWS ECR and EKS deployment |
+| [**Kubernetes troubleshooting**](https://github.com/Reliable-Royalty-29/kubernetes-troubleshooting) | Common Kubernetes operational errors and troubleshooting practice |
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Reliable-Royalty-29">
+    <img src="https://github-readme-stats.vercel.app/api?username=Reliable-Royalty-29&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0C1424&amp;title_color=8DE4EF&amp;text_color=DDE9F5&amp;icon_color=ACB1FF&amp;rank_icon=github" alt="Dheeman's GitHub activity" width="49%">
+  </a>
+  <a href="https://github.com/Reliable-Royalty-29?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reliable-Royalty-29&amp;layout=compact&amp;hide_border=true&amp;bg_color=0C1424&amp;title_color=8DE4EF&amp;text_color=DDE9F5" alt="Most-used languages in public repositories" width="49%">
+  </a>
+</p>
+
+[View my GitHub activity and repositories](https://github.com/Reliable-Royalty-29?tab=repositories)
+
+## Connect
+
+I'm happy to discuss cloud engineering, Kubernetes, infrastructure automation and DevOps/SRE opportunities.
+
+**[LinkedIn](https://linkedin.com/in/dheeman-das) · [Portfolio](https://reliable-royalty-29.github.io/portfolio/) · [Medium](https://medium.com/@dheemandas1997) · [Email](mailto:dheeman2912@gmail.com)**
+
+<p align="center"><sub>Automate thoughtfully. Build for reliability. Keep learning.</sub></p>
